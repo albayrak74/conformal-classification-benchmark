@@ -1,0 +1,753 @@
+{
+ "pac_full_ls_0.1": 0.8015606967456451,
+ "pac_full_ls_0.05": 0.869391582601114,
+ "pac_full_by_K": {
+  "(0, 2]": "0.686",
+  "(2, 10]": "0.877",
+  "(10, 30]": "1.0"
+ },
+ "pac_full_K26": 1.0,
+ "acled_pac_check_maxdiff": 0.0,
+ "acled_pac_seeds": 10,
+ "acs_desc": {
+  "in-distribution": {
+   "acc": 0.8119,
+   "acc_cal": 0.8085,
+   "pos_prior_test": 0.4115,
+   "tv_prior": 0.007,
+   "domain_auc": 0.5036
+  },
+  "CA 2021": {
+   "acc": 0.7955,
+   "acc_cal": 0.8085,
+   "pos_prior_test": 0.4612,
+   "tv_prior": 0.0504,
+   "domain_auc": 0.6368
+  },
+  "CA 2022": {
+   "acc": 0.7914,
+   "acc_cal": 0.8085,
+   "pos_prior_test": 0.4739,
+   "tv_prior": 0.0632,
+   "domain_auc": 0.6358
+  },
+  "CA 2023": {
+   "acc": 0.7859,
+   "acc_cal": 0.8085,
+   "pos_prior_test": 0.4982,
+   "tv_prior": 0.0875,
+   "domain_auc": 0.6464
+  },
+  "Texas": {
+   "acc": 0.7862,
+   "acc_cal": 0.8085,
+   "pos_prior_test": 0.3678,
+   "tv_prior": 0.0429,
+   "domain_auc": 0.9005
+  },
+  "New York": {
+   "acc": 0.7849,
+   "acc_cal": 0.8085,
+   "pos_prior_test": 0.4137,
+   "tv_prior": 0.0131,
+   "domain_auc": 0.9409
+  },
+  "Florida": {
+   "acc": 0.7596,
+   "acc_cal": 0.8085,
+   "pos_prior_test": 0.3333,
+   "tv_prior": 0.0774,
+   "domain_auc": 0.9259
+  },
+  "Puerto Rico": {
+   "acc": 0.7291,
+   "acc_cal": 0.8085,
+   "pos_prior_test": 0.1069,
+   "tv_prior": 0.3039,
+   "domain_auc": 0.9942
+  }
+ },
+ "acs_cov": {
+  "LAC": {
+   "in-distribution": 0.9011,
+   "CA 2021": 0.8904,
+   "CA 2022": 0.8864,
+   "CA 2023": 0.8801,
+   "Texas": 0.8902,
+   "New York": 0.8913,
+   "Florida": 0.8712,
+   "Puerto Rico": 0.8424
+  },
+  "Mondrian-LAC": {
+   "in-distribution": 0.9031,
+   "CA 2021": 0.8963,
+   "CA 2022": 0.8942,
+   "CA 2023": 0.891,
+   "Texas": 0.8821,
+   "New York": 0.8878,
+   "Florida": 0.8571,
+   "Puerto Rico": 0.8163
+  },
+  "APS": {
+   "in-distribution": 0.9007,
+   "CA 2021": 0.8927,
+   "CA 2022": 0.89,
+   "CA 2023": 0.8861,
+   "Texas": 0.8978,
+   "New York": 0.8966,
+   "Florida": 0.8847,
+   "Puerto Rico": 0.8654
+  },
+  "RAPS": {
+   "in-distribution": 0.9008,
+   "CA 2021": 0.8928,
+   "CA 2022": 0.8899,
+   "CA 2023": 0.8858,
+   "Texas": 0.8969,
+   "New York": 0.8961,
+   "Florida": 0.8836,
+   "Puerto Rico": 0.8632
+  },
+  "Mondrian-APS": {
+   "in-distribution": 0.9014,
+   "CA 2021": 0.8956,
+   "CA 2022": 0.8931,
+   "CA 2023": 0.8899,
+   "Texas": 0.8957,
+   "New York": 0.8968,
+   "Florida": 0.8811,
+   "Puerto Rico": 0.8558
+  },
+  "SAPS": {
+   "in-distribution": 0.9028,
+   "CA 2021": 0.8914,
+   "CA 2022": 0.8882,
+   "CA 2023": 0.8822,
+   "Texas": 0.8938,
+   "New York": 0.8923,
+   "Florida": 0.8801,
+   "Puerto Rico": 0.8533
+  },
+  "RC3P": {
+   "in-distribution": 0.9031,
+   "CA 2021": 0.8963,
+   "CA 2022": 0.8942,
+   "CA 2023": 0.891,
+   "Texas": 0.8821,
+   "New York": 0.8878,
+   "Florida": 0.8571,
+   "Puerto Rico": 0.8163
+  },
+  "CCP": {
+   "in-distribution": 0.9015,
+   "CA 2021": 0.8902,
+   "CA 2022": 0.8866,
+   "CA 2023": 0.8801,
+   "Texas": 0.8911,
+   "New York": 0.8927,
+   "Florida": 0.8705,
+   "Puerto Rico": 0.8435
+  },
+  "ERAPS": {
+   "in-distribution": 0.9009,
+   "CA 2021": 0.8911,
+   "CA 2022": 0.8864,
+   "CA 2023": 0.8802,
+   "Texas": 0.8903,
+   "New York": 0.8906,
+   "Florida": 0.872,
+   "Puerto Rico": 0.8438
+  },
+  "ConfTS-APS": {
+   "in-distribution": 0.9002,
+   "CA 2021": 0.8925,
+   "CA 2022": 0.8873,
+   "CA 2023": 0.8814,
+   "Texas": 0.8922,
+   "New York": 0.8926,
+   "Florida": 0.875,
+   "Puerto Rico": 0.8477
+  },
+  "ECP-LAC": {
+   "in-distribution": 0.901,
+   "CA 2021": 0.8904,
+   "CA 2022": 0.8863,
+   "CA 2023": 0.88,
+   "Texas": 0.8901,
+   "New York": 0.8911,
+   "Florida": 0.8711,
+   "Puerto Rico": 0.8422
+  },
+  "W-LAC(BBSE)": {
+   "in-distribution": 0.9011,
+   "CA 2021": 0.8907,
+   "CA 2022": 0.8868,
+   "CA 2023": 0.8805,
+   "Texas": 0.8935,
+   "New York": 0.895,
+   "Florida": 0.8761,
+   "Puerto Rico": 0.8348
+  },
+  "W-LAC(EM)": {
+   "in-distribution": 0.9008,
+   "CA 2021": 0.8905,
+   "CA 2022": 0.8866,
+   "CA 2023": 0.8803,
+   "Texas": 0.8937,
+   "New York": 0.8952,
+   "Florida": 0.8768,
+   "Puerto Rico": 0.8336
+  },
+  "W-LAC(PAC)": {
+   "in-distribution": 0.907,
+   "CA 2021": 0.8971,
+   "CA 2022": 0.8932,
+   "CA 2023": 0.8874,
+   "Texas": 0.9004,
+   "New York": 0.9022,
+   "Florida": 0.8842,
+   "Puerto Rico": 0.843
+  },
+  "W-LAC(PAC-CI)": {
+   "in-distribution": 0.9474,
+   "CA 2021": 0.9395,
+   "CA 2022": 0.937,
+   "CA 2023": 0.931,
+   "Texas": 0.9473,
+   "New York": 0.9483,
+   "Florida": 0.9379,
+   "Puerto Rico": 0.9085
+  },
+  "RV-LAC": {
+   "in-distribution": 0.913,
+   "CA 2021": 0.9001,
+   "CA 2022": 0.8962,
+   "CA 2023": 0.8885,
+   "Texas": 0.93,
+   "New York": 0.9334,
+   "Florida": 0.9351,
+   "Puerto Rico": 0.9249
+  },
+  "W-LAC(oracle)": {
+   "in-distribution": 0.9011,
+   "CA 2021": 0.8929,
+   "CA 2022": 0.8896,
+   "CA 2023": 0.8846,
+   "Texas": 0.8879,
+   "New York": 0.8914,
+   "Florida": 0.8662,
+   "Puerto Rico": 0.8199
+  }
+ },
+ "acs_cov_states": {
+  "LAC": 0.8842,
+  "Mondrian-LAC": 0.8757,
+  "APS": 0.893,
+  "RAPS": 0.8922,
+  "Mondrian-APS": 0.8912,
+  "SAPS": 0.8887,
+  "RC3P": 0.8757,
+  "CCP": 0.8848,
+  "ERAPS": 0.8843,
+  "ConfTS-APS": 0.8866,
+  "ECP-LAC": 0.8841,
+  "W-LAC(BBSE)": 0.8882,
+  "W-LAC(EM)": 0.8886,
+  "W-LAC(PAC)": 0.8956,
+  "W-LAC(PAC-CI)": 0.9445,
+  "RV-LAC": 0.9328,
+  "W-LAC(oracle)": 0.8818
+ },
+ "acs_lac_below85": {
+  "CA 2021": 0.0,
+  "CA 2022": 0.0,
+  "CA 2023": 0.0,
+  "Florida": 0.05,
+  "New York": 0.0,
+  "Puerto Rico": 0.725,
+  "Texas": 0.0,
+  "in-distribution": 0.0
+ },
+ "acs_gain": {
+  "APS": {
+   "med": 0.007500000000000062,
+   "better": 0.8035714285714286
+  },
+  "CCP": {
+   "med": 0.0,
+   "better": 0.475
+  },
+  "ConfTS-APS": {
+   "med": 0.0022499999999999742,
+   "better": 0.6714285714285714
+  },
+  "ECP-LAC": {
+   "med": 0.0,
+   "better": 0.0
+  },
+  "ERAPS": {
+   "med": 0.00024999999999997247,
+   "better": 0.5178571428571429
+  },
+  "Mondrian-APS": {
+   "med": 0.006750000000000034,
+   "better": 0.8178571428571428
+  },
+  "Mondrian-LAC": {
+   "med": -0.0020000000000000018,
+   "better": 0.4714285714285714
+  },
+  "RAPS": {
+   "med": 0.006750000000000034,
+   "better": 0.7928571428571428
+  },
+  "RC3P": {
+   "med": -0.0020000000000000018,
+   "better": 0.4714285714285714
+  },
+  "RV-LAC": {
+   "med": 0.022374999999999978,
+   "better": 0.9714285714285714
+  },
+  "SAPS": {
+   "med": 0.003250000000000086,
+   "better": 0.6642857142857143
+  },
+  "TS-APS": {
+   "med": 0.00737500000000002,
+   "better": 0.775
+  },
+  "W-LAC(BBSE)": {
+   "med": 0.0007500000000000284,
+   "better": 0.5892857142857143
+  },
+  "W-LAC(EM)": {
+   "med": 0.0007500000000000284,
+   "better": 0.6071428571428571
+  },
+  "W-LAC(PAC)": {
+   "med": 0.007750000000000035,
+   "better": 0.9535714285714286
+  },
+  "W-LAC(PAC-CI)": {
+   "med": 0.05525000000000002,
+   "better": 1.0
+  },
+  "W-LAC(oracle)": {
+   "med": 0.0,
+   "better": 0.4857142857142857
+  }
+ },
+ "acs_size": {
+  "LAC": {
+   "in-distribution": 1.221,
+   "CA 2021": 1.225,
+   "CA 2022": 1.224,
+   "CA 2023": 1.222,
+   "Texas": 1.249,
+   "New York": 1.253,
+   "Florida": 1.26,
+   "Puerto Rico": 1.253
+  },
+  "Mondrian-LAC": {
+   "in-distribution": 1.23,
+   "CA 2021": 1.233,
+   "CA 2022": 1.232,
+   "CA 2023": 1.229,
+   "Texas": 1.255,
+   "New York": 1.26,
+   "Florida": 1.265,
+   "Puerto Rico": 1.269
+  },
+  "APS": {
+   "in-distribution": 1.328,
+   "CA 2021": 1.337,
+   "CA 2022": 1.336,
+   "CA 2023": 1.335,
+   "Texas": 1.371,
+   "New York": 1.37,
+   "Florida": 1.379,
+   "Puerto Rico": 1.37
+  },
+  "RAPS": {
+   "in-distribution": 1.321,
+   "CA 2021": 1.329,
+   "CA 2022": 1.329,
+   "CA 2023": 1.327,
+   "Texas": 1.362,
+   "New York": 1.362,
+   "Florida": 1.37,
+   "Puerto Rico": 1.36
+  },
+  "Mondrian-APS": {
+   "in-distribution": 1.337,
+   "CA 2021": 1.345,
+   "CA 2022": 1.345,
+   "CA 2023": 1.343,
+   "Texas": 1.377,
+   "New York": 1.377,
+   "Florida": 1.387,
+   "Puerto Rico": 1.382
+  },
+  "SAPS": {
+   "in-distribution": 1.291,
+   "CA 2021": 1.295,
+   "CA 2022": 1.294,
+   "CA 2023": 1.288,
+   "Texas": 1.322,
+   "New York": 1.321,
+   "Florida": 1.338,
+   "Puerto Rico": 1.316
+  },
+  "RC3P": {
+   "in-distribution": 1.23,
+   "CA 2021": 1.233,
+   "CA 2022": 1.232,
+   "CA 2023": 1.229,
+   "Texas": 1.255,
+   "New York": 1.26,
+   "Florida": 1.265,
+   "Puerto Rico": 1.269
+  },
+  "CCP": {
+   "in-distribution": 1.222,
+   "CA 2021": 1.225,
+   "CA 2022": 1.225,
+   "CA 2023": 1.222,
+   "Texas": 1.251,
+   "New York": 1.257,
+   "Florida": 1.258,
+   "Puerto Rico": 1.255
+  },
+  "ERAPS": {
+   "in-distribution": 1.226,
+   "CA 2021": 1.232,
+   "CA 2022": 1.229,
+   "CA 2023": 1.227,
+   "Texas": 1.256,
+   "New York": 1.257,
+   "Florida": 1.266,
+   "Puerto Rico": 1.26
+  },
+  "ConfTS-APS": {
+   "in-distribution": 1.239,
+   "CA 2021": 1.25,
+   "CA 2022": 1.245,
+   "CA 2023": 1.243,
+   "Texas": 1.274,
+   "New York": 1.277,
+   "Florida": 1.284,
+   "Puerto Rico": 1.278
+  },
+  "ECP-LAC": {
+   "in-distribution": 1.22,
+   "CA 2021": 1.225,
+   "CA 2022": 1.224,
+   "CA 2023": 1.221,
+   "Texas": 1.248,
+   "New York": 1.253,
+   "Florida": 1.259,
+   "Puerto Rico": 1.253
+  },
+  "W-LAC(BBSE)": {
+   "in-distribution": 1.221,
+   "CA 2021": 1.226,
+   "CA 2022": 1.226,
+   "CA 2023": 1.223,
+   "Texas": 1.258,
+   "New York": 1.265,
+   "Florida": 1.274,
+   "Puerto Rico": 1.234
+  },
+  "W-LAC(EM)": {
+   "in-distribution": 1.22,
+   "CA 2021": 1.226,
+   "CA 2022": 1.225,
+   "CA 2023": 1.222,
+   "Texas": 1.258,
+   "New York": 1.265,
+   "Florida": 1.276,
+   "Puerto Rico": 1.231
+  },
+  "W-LAC(PAC)": {
+   "in-distribution": 1.239,
+   "CA 2021": 1.245,
+   "CA 2022": 1.245,
+   "CA 2023": 1.243,
+   "Texas": 1.279,
+   "New York": 1.287,
+   "Florida": 1.297,
+   "Puerto Rico": 1.254
+  },
+  "W-LAC(PAC-CI)": {
+   "in-distribution": 1.394,
+   "CA 2021": 1.403,
+   "CA 2022": 1.402,
+   "CA 2023": 1.396,
+   "Texas": 1.452,
+   "New York": 1.461,
+   "Florida": 1.476,
+   "Puerto Rico": 1.426
+  },
+  "RV-LAC": {
+   "in-distribution": 1.259,
+   "CA 2021": 1.254,
+   "CA 2022": 1.254,
+   "CA 2023": 1.247,
+   "Texas": 1.383,
+   "New York": 1.407,
+   "Florida": 1.468,
+   "Puerto Rico": 1.567
+  },
+  "W-LAC(oracle)": {
+   "in-distribution": 1.221,
+   "CA 2021": 1.232,
+   "CA 2022": 1.234,
+   "CA 2023": 1.235,
+   "Texas": 1.241,
+   "New York": 1.254,
+   "Florida": 1.246,
+   "Puerto Rico": 1.197
+  }
+ },
+ "acled_cov": {
+  "LAC": {
+   "in-distribution": 0.9052,
+   "2024": 0.7907,
+   "2025": 0.6625,
+   "Europe": 0.7854,
+   "Middle East": 0.7258,
+   "Southeast Asia": 0.5288,
+   "Africa": 0.7208
+  },
+  "Mondrian-LAC": {
+   "in-distribution": 0.9035,
+   "2024": 0.8007,
+   "2025": 0.746,
+   "Europe": 0.7598,
+   "Middle East": 0.6254,
+   "Southeast Asia": 0.5419,
+   "Africa": 0.7478
+  },
+  "APS": {
+   "in-distribution": 0.9003,
+   "2024": 0.81,
+   "2025": 0.7055,
+   "Europe": 0.8181,
+   "Middle East": 0.8222,
+   "Southeast Asia": 0.6846,
+   "Africa": 0.8378
+  },
+  "RAPS": {
+   "in-distribution": 0.9009,
+   "2024": 0.8073,
+   "2025": 0.7015,
+   "Europe": 0.8149,
+   "Middle East": 0.8165,
+   "Southeast Asia": 0.6747,
+   "Africa": 0.8317
+  },
+  "Mondrian-APS": {
+   "in-distribution": 0.9012,
+   "2024": 0.86,
+   "2025": 0.7993,
+   "Europe": 0.8152,
+   "Middle East": 0.7845,
+   "Southeast Asia": 0.6971,
+   "Africa": 0.8694
+  },
+  "SAPS": {
+   "in-distribution": 0.9046,
+   "2024": 0.7961,
+   "2025": 0.6861,
+   "Europe": 0.7956,
+   "Middle East": 0.7621,
+   "Southeast Asia": 0.5943,
+   "Africa": 0.7695
+  },
+  "RC3P": {
+   "in-distribution": 0.9034,
+   "2024": 0.8072,
+   "2025": 0.7544,
+   "Europe": 0.758,
+   "Middle East": 0.62,
+   "Southeast Asia": 0.5326,
+   "Africa": 0.7387
+  },
+  "CCP": {
+   "in-distribution": 0.9042,
+   "2024": 0.8076,
+   "2025": 0.7466,
+   "Europe": 0.7671,
+   "Middle East": 0.7139,
+   "Southeast Asia": 0.5329,
+   "Africa": 0.744
+  },
+  "ERAPS": {
+   "in-distribution": 0.9036,
+   "2024": 0.7828,
+   "2025": 0.6573,
+   "Europe": 0.7719,
+   "Middle East": 0.7984,
+   "Southeast Asia": 0.6698,
+   "Africa": 0.8178
+  },
+  "ConfTS-APS": {
+   "in-distribution": 0.9033,
+   "2024": 0.7916,
+   "2025": 0.6688,
+   "Europe": 0.7844,
+   "Middle East": 0.7636,
+   "Southeast Asia": 0.6184,
+   "Africa": 0.777
+  },
+  "ECP-LAC": {
+   "in-distribution": 0.9051,
+   "2024": 0.7907,
+   "2025": 0.6624,
+   "Europe": 0.7894,
+   "Middle East": 0.7486,
+   "Southeast Asia": 0.5751,
+   "Africa": 0.7553
+  },
+  "W-LAC(BBSE)": {
+   "in-distribution": 0.9057,
+   "2024": 0.8624,
+   "2025": 0.7605,
+   "Europe": 0.766,
+   "Middle East": 0.7832,
+   "Southeast Asia": 0.6846,
+   "Africa": 0.8376
+  },
+  "W-LAC(EM)": {
+   "in-distribution": 0.902,
+   "2024": 0.8639,
+   "2025": 0.7571,
+   "Europe": 0.7633,
+   "Middle East": 0.817,
+   "Southeast Asia": 0.7577,
+   "Africa": 0.9024
+  },
+  "W-LAC(PAC)": {
+   "in-distribution": 0.9143,
+   "2024": 0.872,
+   "2025": 0.7733,
+   "Europe": 0.7822,
+   "Middle East": 0.801,
+   "Southeast Asia": 0.756,
+   "Africa": 0.8776
+  },
+  "W-LAC(PAC-CI)": {
+   "in-distribution": 0.9905,
+   "2024": 0.9707,
+   "2025": 0.9449,
+   "Europe": 0.9834,
+   "Middle East": 0.9949,
+   "Southeast Asia": 0.9994,
+   "Africa": 0.9972
+  },
+  "RV-LAC": {
+   "in-distribution": 0.9235,
+   "2024": 1.0,
+   "2025": 1.0,
+   "Europe": 0.999,
+   "Middle East": 0.9985,
+   "Southeast Asia": 1.0,
+   "Africa": 1.0
+  },
+  "W-LAC(oracle)": {
+   "in-distribution": 0.9047,
+   "2024": 0.8605,
+   "2025": 0.774,
+   "Europe": 0.7726,
+   "Middle East": 0.7393,
+   "Southeast Asia": 0.5918,
+   "Africa": 0.8115
+  }
+ },
+ "acled_cov_geo": {
+  "LAC": 0.6902,
+  "Mondrian-LAC": 0.6687,
+  "APS": 0.7907,
+  "RAPS": 0.7845,
+  "Mondrian-APS": 0.7915,
+  "SAPS": 0.7304,
+  "RC3P": 0.6623,
+  "CCP": 0.6895,
+  "ERAPS": 0.7645,
+  "ConfTS-APS": 0.7359,
+  "ECP-LAC": 0.7171,
+  "W-LAC(BBSE)": 0.7679,
+  "W-LAC(EM)": 0.8101,
+  "W-LAC(PAC)": 0.8042,
+  "W-LAC(PAC-CI)": 0.9937,
+  "RV-LAC": 0.9994,
+  "W-LAC(oracle)": 0.7288
+ },
+ "acled_pac_full": {
+  "2024": 0.105,
+  "2025": 0.158,
+  "Africa": 0.885,
+  "Europe": 0.8,
+  "Middle East": 0.758,
+  "Southeast Asia": 0.95,
+  "in-distribution": 0.12
+ },
+ "acled_pac_size": {
+  "2024": 2.271,
+  "2025": 2.414,
+  "Africa": 3.865,
+  "Europe": 3.63,
+  "Middle East": 3.655,
+  "Southeast Asia": 3.95,
+  "in-distribution": 2.176
+ },
+ "acs_monitor": {
+  "acs_geographic": {
+   "fail": 0.1125,
+   "b1": "ATC",
+   "m1": 0.018639843750000003,
+   "b2": "OSW",
+   "m2": 0.019972876136329375,
+   "naive": 0.021147656250000018,
+   "sens": 0.1111111111111111,
+   "fa": 0.17253521126760563,
+   "cs": 0.88052109375,
+   "cr": 0.88986328125,
+   "ss": 1.31459375,
+   "sr": 1.34970078125,
+   "ecp": 0.87364375,
+   "mae_all": {
+    "SELF": 0.0235,
+    "ATC": 0.0186,
+    "BBSE": 0.0214,
+    "LEAP": 0.0213,
+    "COT": 0.1047,
+    "OSW": 0.02
+   }
+  },
+  "acs_temporal": {
+   "fail": 0.0,
+   "b1": "OSW",
+   "m1": 0.013147591332861728,
+   "b2": "BBSE",
+   "m2": 0.01320075490223335,
+   "naive": 0.012966666666666692,
+   "sens": NaN,
+   "fa": 0.008333333333333333,
+   "cs": 0.8874062499999998,
+   "cr": 0.8876322916666666,
+   "ss": 1.2793812500000001,
+   "sr": 1.2801718750000002,
+   "ecp": 0.8855541666666666,
+   "mae_all": {
+    "SELF": 0.0165,
+    "ATC": 0.0148,
+    "BBSE": 0.0132,
+    "LEAP": 0.0134,
+    "COT": 0.1008,
+    "OSW": 0.0131
+   }
+  }
+ }
+}
